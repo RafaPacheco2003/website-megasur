@@ -1,0 +1,2 @@
+[15-Jun-2023 03:07:56 UTC] PHP Deprecated:  __autoload() is deprecated, use spl_autoload_register() instead in /home/luarmark/public_html/megasur/PHPMailer/PHPMailerAutoload.php on line 45
+[15-Jun-2023 03:12:16 UTC] PHP Deprecated:  __autoload() is deprecated, use spl_autoload_register() instead in /home/luarmark/public_html/megasur/PHPMailer/PHPMailerAutoload.php on line 45
